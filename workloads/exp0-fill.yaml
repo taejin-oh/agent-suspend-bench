@@ -1,0 +1,104 @@
+# Baseline measurement script (experiment 0). Added by this repository, not shipped with Substrate.
+# One session, normal (non-turnover) mode: the actor sleeps for `think` before every step, so
+# sleep time = 10 s x agentsession_think_scale. Deploy with ACTOR_MEMORY=2Gi.
+# Memory: 640Mi + 32Mi + 192Mi + 96Mi = 960Mi, the key sizes of Substrate's personal-assistant.yaml.
+# Every step overwrites the whole memory after each wake (restored memory is not read).
+name: exp0-fill
+min_actor_memory: 2Gi
+steps:
+  - name: 01_fill
+    agent: fills its whole memory and writes its files
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - write_disk: {key: session_db, size: 6Mi}
+      - write_disk: {key: memory_index, size: 4Mi}
+      - write_disk: {key: index_snapshot, size: 3Mi}
+      - write_disk: {key: session_wal, size: 4Mi}
+      - write_disk: {key: browser_cache, size: 8Mi}
+      - write_disk: {key: small_files, size: 1Mi}
+      - ping: {}
+  - name: 02_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 03_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 04_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 05_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 06_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 07_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 08_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 09_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}
+  - name: 10_fill
+    agent: overwrites its whole memory
+    think: 10s
+    ops:
+      - fill_ram: {key: gateway_heap, size: 640Mi}
+      - fill_ram: {key: catalog_cache, size: 32Mi}
+      - fill_ram: {key: browser, size: 192Mi}
+      - fill_ram: {key: dream_retained, size: 96Mi}
+      - ping: {}

@@ -27,6 +27,7 @@ scripts/stage.sh status                             # 진행 상태와 다음에
 | 문서 | 내용 |
 |---|---|
 | `docs/handoff/HANDOFF.md` | 서버 검증 작업 지시서 (진행, 판정, 문제 대응, 보고 형식) |
+| `docs/handoff/exp0-baseline.md` | 기준 측정(Agent 한 개의 재우기·깨우기 시간과 snapshot 크기) 작업 지시서. `scripts/exp0.sh status`의 `NEXT:`를 따라 진행 |
 | `README.md` | 절차 설명, 결과 파일 읽는 법, Mac 결과 |
 | `docs/workload-patterns.md` | 부하 조절값의 뜻, 결과를 어디까지 믿을 수 있는가 |
 | `docs/capacity-eval.md` | G 단계(자리가 모자란 환경의 평가)의 설계, 결과 읽는 법, 말할 수 없는 것 |

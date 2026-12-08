@@ -1,0 +1,8 @@
+{
+  "name": "head-message-deck-kit",
+  "private": true,
+  "description": "head-message-deck 스킬의 장표 생성 부품",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

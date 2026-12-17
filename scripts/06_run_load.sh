@@ -25,7 +25,8 @@ kubectl --context "$KCTX" get pods -n benchmark-workloads --no-headers > "$out/w
 "$ROOT/scripts/collect.sh" start "$out" >/dev/null
 curl -s -X POST "$L/stats/reset" >/dev/null
 curl -s -X POST "${args[@]}" "$L/swarm" | tee -a "$out/run.txt"; echo
-sleep "$dur"
+# RUN_WAIT_CMD 가 있으면 고정 시간 대신 그 명령이 끝날 때까지 기다린다 (scripts/mix.sh: 교체가 시작된 뒤부터 시간을 센다).
+if [ -n "${RUN_WAIT_CMD:-}" ]; then $RUN_WAIT_CMD "$out" "$dur"; else sleep "$dur"; fi
 curl -s "$L/stats/requests" > "$out/stats.json"
 curl -s "$L/stats/requests/csv" > "$out/stats.csv"
 curl -s "$L/stats/failures/csv" > "$out/failures.csv"

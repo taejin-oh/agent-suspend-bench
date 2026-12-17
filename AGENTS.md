@@ -21,6 +21,7 @@ scripts/stage.sh status                             # 진행 상태와 다음에
 - 사용자가 분명히 지시하지 않았으면 하지 않습니다: `sudo`, 시스템·Docker·프록시 설정 변경, TLS 검증 끄기, 이 작업이 만들지 않은 컨테이너나 클러스터를 지우기, `git commit`/`git push`, `scripts/99_teardown.sh`, `src/substrate/` 수정.
 - `scripts/env.sh`를 직접 `source`하지 않습니다. `scripts/` 안의 스크립트를 실행합니다.
 - 계획표(`scripts/stage.sh plan`)에 없는 조건을 지어내서 실행하지 않습니다.
+- 저장소에 없는 평가 스크립트를 스스로 만들어 돌리지 않습니다. 필요한 평가가 저장소에 없으면 멈추고 사용자에게 알립니다. 만든 조건이 사용자의 의도와 다르면 결과를 쓸 수 없습니다.
 
 ## 문서
 
@@ -28,6 +29,7 @@ scripts/stage.sh status                             # 진행 상태와 다음에
 |---|---|
 | `docs/handoff/HANDOFF.md` | 서버 검증 작업 지시서 (진행, 판정, 문제 대응, 보고 형식) |
 | `docs/handoff/exp0-baseline.md` | 기준 측정(Agent 한 개의 재우기·깨우기 시간과 snapshot 크기) 작업 지시서. `scripts/exp0.sh status`의 `NEXT:`를 따라 진행 |
+| `docs/handoff/mix-run.md` | 혼합 경로 평가(resume이 메모리, 로컬 SSD, 오브젝트 스토리지 가운데 어디서 읽혔는지를 한 실행 안에서 기록) 작업 지시서. `scripts/mix.sh status`의 `NEXT:`를 따라 진행 |
 | `docs/handoff/precheck.md` | 평가 전 확인(서버 환경, 장치 성능, 기준 측정에 든 사전 검증) 작업 지시서. `scripts/precheck.sh status`의 `NEXT:`를 따라 진행 |
 | `README.md` | 절차 설명, 결과 파일 읽는 법, Mac 결과 |
 | `docs/workload-patterns.md` | 부하 조절값의 뜻, 결과를 어디까지 믿을 수 있는가 |

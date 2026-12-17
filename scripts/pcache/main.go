@@ -3,12 +3,16 @@
 // 사용: pcache stat  <glob>             "남은바이트 전체바이트" 한 줄
 //       pcache evict <glob>             비운 뒤 stat 과 같은 한 줄
 //       pcache loop  evict|watch <glob> 2초마다 "T <유닉스초> <남은바이트> <전체바이트>" (evict 는 매번 비운 뒤 센다)
+//       pcache each  <쉬는초> <glob>     폴더별로 센다. 한 바퀴마다 폴더당 "D <유닉스초> <남은바이트> <전체바이트> <폴더 수정시각> <폴더>",
+//                                       끝에 "E <시작> <끝> <폴더 수>" 를 찍고 <쉬는초> 만큼 쉰다. 비우지 않는다
 package main
 
 import (
+	"bufio"
 	"fmt"
 	"os"
 	"path/filepath"
+	"strconv"
 	"syscall"
 	"time"
 	"unsafe"
@@ -63,6 +67,34 @@ func all(glob string, evict bool) (res, size int64) {
 	return
 }
 
+// each: glob 에 걸린 파일을 폴더별로 묶어 센다. 폴더 하나가 snapshot 하나다.
+func each(glob string, w *bufio.Writer) {
+	now := func() float64 { return float64(time.Now().UnixMilli()) / 1000 }
+	t0 := now()
+	files, _ := filepath.Glob(glob)
+	n := 0
+	for i := 0; i < len(files); {
+		dir := filepath.Dir(files[i])
+		var res, size int64
+		for ; i < len(files) && filepath.Dir(files[i]) == dir; i++ { // Glob 결과는 정렬돼 있어 같은 폴더가 이어진다
+			r, s := one(files[i], false)
+			res += r
+			size += s
+		}
+		if size == 0 {
+			continue
+		}
+		var mt int64
+		if st, err := os.Stat(dir); err == nil {
+			mt = st.ModTime().Unix()
+		}
+		fmt.Fprintf(w, "D %.3f %d %d %d %s\n", now(), res, size, mt, dir)
+		n++
+	}
+	fmt.Fprintf(w, "E %.3f %.3f %d\n", t0, now(), n)
+	w.Flush()
+}
+
 func main() {
 	a := os.Args
 	switch {
@@ -75,8 +107,19 @@ func main() {
 			fmt.Println("T", time.Now().Unix(), r, s)
 			time.Sleep(2 * time.Second)
 		}
+	case len(a) == 4 && a[1] == "each":
+		gap, err := strconv.Atoi(a[2])
+		if err != nil || gap < 1 {
+			fmt.Fprintln(os.Stderr, "pcache each: <쉬는초> 는 1 이상의 정수")
+			os.Exit(2)
+		}
+		w := bufio.NewWriter(os.Stdout)
+		for {
+			each(a[3], w)
+			time.Sleep(time.Duration(gap) * time.Second)
+		}
 	default:
-		fmt.Fprintln(os.Stderr, "usage: pcache stat|evict <glob> | pcache loop evict|watch <glob>")
+		fmt.Fprintln(os.Stderr, "usage: pcache stat|evict <glob> | pcache loop evict|watch <glob> | pcache each <sec> <glob>")
 		os.Exit(2)
 	}
 }

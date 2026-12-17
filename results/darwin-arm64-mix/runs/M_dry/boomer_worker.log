@@ -1,0 +1,98 @@
+{"time":"2026-12-17T01:44:04.253488105Z","level":"INFO","msg":"dynconfig fetch enabled","url":"http://127.0.0.1:8089/boomer-config","poll_interval":10000000000}
+{"time":"2026-12-17T01:44:04.253667772Z","level":"INFO","msg":"registered boomer task","user_class":"AgentSessionUser","user_class_flag":"agentsession"}
+{"time":"2026-12-17T01:44:04.253706897Z","level":"INFO","msg":"new slave runner"}
+{"time":"2026-12-17T01:44:04.253711355Z","level":"INFO","msg":"Boomer is built with gomq support."}
+{"time":"2026-12-17T01:44:04.505987937Z","level":"INFO","msg":"Boomer is connected to master(tcp://127.0.0.1:5557) press Ctrl+c to quit."}
+{"time":"2026-12-17T01:44:10.493332566Z","level":"INFO","msg":"dynconfig applied","trigger":"spawn","trace_probability":0,"config":"{Lifecycle:{ResumeMode:explicit LifecycleMode:async} Script:coding-session ScriptFile:/etc/agentsession/script.yaml ThinkScale:1 SnapshotSteps: PhaseIn:0s ResumeRetryBudget:1m0s Awake:2 TargetRPS:0.5}"}
+{"time":"2026-12-17T01:44:10.493388316Z","level":"INFO","msg":"The total number of clients required is  2"}
+{"time":"2026-12-17T01:44:10.493395858Z","level":"INFO","msg":"The current number of clients is 0, 2 clients will be added"}
+{"time":"2026-12-17T01:44:10.493839567Z","level":"INFO","msg":"agentsession: loaded script","script":"our-test","source":"/etc/agentsession/script.yaml","steps":5,"declared_ram":"64Mi","declared_disk":"24832Ki","min_actor_memory":"512Mi"}
+{"time":"2026-12-17T01:44:10.539609759Z","level":"INFO","msg":"Creating agent session","actor":"agent-46d7ceac-f71c-483c-9290-ed9f455d236f"}
+{"time":"2026-12-17T01:44:10.539752968Z","level":"INFO","msg":"Creating agent session","actor":"agent-11a9a2ca-df40-4324-9534-bed033c92cfd"}
+{"time":"2026-12-17T01:44:11.496230011Z","level":"INFO","msg":"The total number of clients required is  4"}
+{"time":"2026-12-17T01:44:11.49627397Z","level":"INFO","msg":"The current number of clients is 2, 2 clients will be added"}
+{"time":"2026-12-17T01:44:11.496585554Z","level":"INFO","msg":"Creating agent session","actor":"agent-f0030473-2392-479b-b95c-7c4d24f94d31"}
+{"time":"2026-12-17T01:44:11.496711845Z","level":"INFO","msg":"Creating agent session","actor":"agent-d79251dc-67c2-44bb-9da0-25a70a714df8"}
+{"time":"2026-12-17T01:44:12.503040338Z","level":"INFO","msg":"The total number of clients required is  6"}
+{"time":"2026-12-17T01:44:12.503135796Z","level":"INFO","msg":"The current number of clients is 4, 2 clients will be added"}
+{"time":"2026-12-17T01:44:12.504653882Z","level":"INFO","msg":"Creating agent session","actor":"agent-c374ee2d-5f3e-4121-b238-4f5d5d658cd1"}
+{"time":"2026-12-17T01:44:12.504573548Z","level":"INFO","msg":"Creating agent session","actor":"agent-74d50333-e2af-49e7-be9c-4d8370249454"}
+{"time":"2026-12-17T01:44:13.50277957Z","level":"INFO","msg":"The total number of clients required is  8"}
+{"time":"2026-12-17T01:44:13.502813904Z","level":"INFO","msg":"The current number of clients is 6, 2 clients will be added"}
+{"time":"2026-12-17T01:44:13.503099571Z","level":"INFO","msg":"Creating agent session","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:44:13.503488988Z","level":"INFO","msg":"Creating agent session","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:44:14.501488926Z","level":"INFO","msg":"The total number of clients required is  10"}
+{"time":"2026-12-17T01:44:14.501518135Z","level":"INFO","msg":"The current number of clients is 8, 2 clients will be added"}
+{"time":"2026-12-17T01:44:14.501704385Z","level":"INFO","msg":"Creating agent session","actor":"agent-366028bd-1a0c-4abc-b2c5-3afb729a2347"}
+{"time":"2026-12-17T01:44:14.501832677Z","level":"INFO","msg":"Creating agent session","actor":"agent-b18667a8-4ae3-4e6f-8e7c-bc25f70d47d6"}
+{"time":"2026-12-17T01:44:15.506217666Z","level":"INFO","msg":"The total number of clients required is  12"}
+{"time":"2026-12-17T01:44:15.506257249Z","level":"INFO","msg":"The current number of clients is 10, 2 clients will be added"}
+{"time":"2026-12-17T01:44:15.506604083Z","level":"INFO","msg":"Creating agent session","actor":"agent-0064ede5-152f-4ff5-bd36-c611fea28bfa"}
+{"time":"2026-12-17T01:44:15.507453835Z","level":"INFO","msg":"Creating agent session","actor":"agent-1cd7b3f6-deea-4922-9056-b67a464996e4"}
+{"time":"2026-12-17T01:44:16.509249653Z","level":"INFO","msg":"The total number of clients required is  14"}
+{"time":"2026-12-17T01:44:16.509317862Z","level":"INFO","msg":"The current number of clients is 12, 2 clients will be added"}
+{"time":"2026-12-17T01:44:16.509699279Z","level":"INFO","msg":"Creating agent session","actor":"agent-11f4a9be-ef2e-434c-a21f-efb660ad570b"}
+{"time":"2026-12-17T01:44:16.510576655Z","level":"INFO","msg":"Creating agent session","actor":"agent-ed7e9810-d42f-40bf-92a4-84c9b40f2680"}
+{"time":"2026-12-17T01:44:17.51100043Z","level":"INFO","msg":"The total number of clients required is  16"}
+{"time":"2026-12-17T01:44:17.511068264Z","level":"INFO","msg":"The current number of clients is 14, 2 clients will be added"}
+{"time":"2026-12-17T01:44:17.511668931Z","level":"INFO","msg":"Creating agent session","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:44:17.51186989Z","level":"INFO","msg":"Creating agent session","actor":"agent-d7580d98-fc67-40d3-a7f9-42ac2ee9e21c"}
+{"time":"2026-12-17T01:45:20.256495605Z","level":"INFO","msg":"agentsession: turnover fill done","awake":2,"parked":14}
+{"time":"2026-12-17T01:45:50.849844425Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:46:17.758059798Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:46:39.021248994Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d79251dc-67c2-44bb-9da0-25a70a714df8"}
+{"time":"2026-12-17T01:46:40.603431752Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11f4a9be-ef2e-434c-a21f-efb660ad570b"}
+{"time":"2026-12-17T01:46:45.00498855Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-b18667a8-4ae3-4e6f-8e7c-bc25f70d47d6"}
+{"time":"2026-12-17T01:46:46.980737774Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:46:56.583700414Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-1cd7b3f6-deea-4922-9056-b67a464996e4"}
+{"time":"2026-12-17T01:46:59.249619593Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-c374ee2d-5f3e-4121-b238-4f5d5d658cd1"}
+{"time":"2026-12-17T01:47:11.12765725Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11a9a2ca-df40-4324-9534-bed033c92cfd"}
+{"time":"2026-12-17T01:47:15.455459138Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-f0030473-2392-479b-b95c-7c4d24f94d31"}
+{"time":"2026-12-17T01:47:35.840356094Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-0064ede5-152f-4ff5-bd36-c611fea28bfa"}
+{"time":"2026-12-17T01:47:48.621147802Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-ed7e9810-d42f-40bf-92a4-84c9b40f2680"}
+{"time":"2026-12-17T01:47:57.339575408Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-74d50333-e2af-49e7-be9c-4d8370249454"}
+{"time":"2026-12-17T01:48:03.320623588Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d7580d98-fc67-40d3-a7f9-42ac2ee9e21c"}
+{"time":"2026-12-17T01:48:21.521324345Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-c374ee2d-5f3e-4121-b238-4f5d5d658cd1"}
+{"time":"2026-12-17T01:48:32.901584256Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-46d7ceac-f71c-483c-9290-ed9f455d236f"}
+{"time":"2026-12-17T01:48:49.238174156Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-366028bd-1a0c-4abc-b2c5-3afb729a2347"}
+{"time":"2026-12-17T01:48:57.247019687Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:49:01.210239214Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:49:03.198560312Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d79251dc-67c2-44bb-9da0-25a70a714df8"}
+{"time":"2026-12-17T01:49:13.721442872Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-b18667a8-4ae3-4e6f-8e7c-bc25f70d47d6"}
+{"time":"2026-12-17T01:49:19.087895082Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:49:27.538707982Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-0064ede5-152f-4ff5-bd36-c611fea28bfa"}
+{"time":"2026-12-17T01:49:30.903082258Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d7580d98-fc67-40d3-a7f9-42ac2ee9e21c"}
+{"time":"2026-12-17T01:50:08.100153441Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-1cd7b3f6-deea-4922-9056-b67a464996e4"}
+{"time":"2026-12-17T01:50:18.744596767Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-46d7ceac-f71c-483c-9290-ed9f455d236f"}
+{"time":"2026-12-17T01:50:22.887714647Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11f4a9be-ef2e-434c-a21f-efb660ad570b"}
+{"time":"2026-12-17T01:50:43.213913515Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-74d50333-e2af-49e7-be9c-4d8370249454"}
+{"time":"2026-12-17T01:50:45.337400835Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:50:53.314176024Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11a9a2ca-df40-4324-9534-bed033c92cfd"}
+{"time":"2026-12-17T01:50:57.707952433Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:51:02.844505204Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d79251dc-67c2-44bb-9da0-25a70a714df8"}
+{"time":"2026-12-17T01:51:18.092615258Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-c374ee2d-5f3e-4121-b238-4f5d5d658cd1"}
+{"time":"2026-12-17T01:51:24.649366911Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-ed7e9810-d42f-40bf-92a4-84c9b40f2680"}
+{"time":"2026-12-17T01:51:33.391730826Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:51:39.531896359Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-f0030473-2392-479b-b95c-7c4d24f94d31"}
+{"time":"2026-12-17T01:52:07.661475914Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-366028bd-1a0c-4abc-b2c5-3afb729a2347"}
+{"time":"2026-12-17T01:52:31.153282421Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11a9a2ca-df40-4324-9534-bed033c92cfd"}
+{"time":"2026-12-17T01:52:33.819324328Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d7580d98-fc67-40d3-a7f9-42ac2ee9e21c"}
+{"time":"2026-12-17T01:52:35.320119805Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:52:39.132446156Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-b18667a8-4ae3-4e6f-8e7c-bc25f70d47d6"}
+{"time":"2026-12-17T01:52:43.512030019Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-1cd7b3f6-deea-4922-9056-b67a464996e4"}
+{"time":"2026-12-17T01:52:47.494432235Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:52:58.487584108Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:52:59.569963316Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-0064ede5-152f-4ff5-bd36-c611fea28bfa"}
+{"time":"2026-12-17T01:53:08.764156571Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-46d7ceac-f71c-483c-9290-ed9f455d236f"}
+{"time":"2026-12-17T01:53:26.877941124Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-366028bd-1a0c-4abc-b2c5-3afb729a2347"}
+{"time":"2026-12-17T01:54:02.951203105Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-365e56fe-df0d-4ba5-98f3-87272e17ea65"}
+{"time":"2026-12-17T01:54:19.309680026Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-54dc48f9-c402-4432-b56b-b07e01e8f211"}
+{"time":"2026-12-17T01:54:27.841340743Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-ed7e9810-d42f-40bf-92a4-84c9b40f2680"}
+{"time":"2026-12-17T01:54:32.927992974Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d79251dc-67c2-44bb-9da0-25a70a714df8"}
+{"time":"2026-12-17T01:54:37.759039687Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-908bc6cc-30b4-4172-ac36-39a1306248fd"}
+{"time":"2026-12-17T01:54:39.948323251Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-11f4a9be-ef2e-434c-a21f-efb660ad570b"}
+{"time":"2026-12-17T01:54:42.976158266Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-46d7ceac-f71c-483c-9290-ed9f455d236f"}
+{"time":"2026-12-17T01:54:47.440656235Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-c374ee2d-5f3e-4121-b238-4f5d5d658cd1"}
+{"time":"2026-12-17T01:54:49.324823348Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-d7580d98-fc67-40d3-a7f9-42ac2ee9e21c"}
+{"time":"2026-12-17T01:54:57.017265863Z","level":"INFO","msg":"agent session completed the full script; starting over","actor":"agent-74d50333-e2af-49e7-be9c-4d8370249454"}
+{"time":"2026-12-17T01:55:21.407087695Z","level":"INFO","msg":"Recv stop message from master, all the goroutines are stopped"}

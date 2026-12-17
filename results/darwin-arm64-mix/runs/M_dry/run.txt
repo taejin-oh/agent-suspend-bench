@@ -1,0 +1,10 @@
+name=M_dry users=16 duration_s=608 extra=lifecycle_mode=async agentsession_awake=2 target_rps=0.5
+deployed=user_class=agentsession script=smoke-5step.yaml actor_memory=512Mi worker_count=1 worker_memory=1536Mi
+objectstore_plugin_args=["node","--socket=/run/objectstore-plugin/node.sock","--root=/var/lib/ate","--asset-staging-dir=/var/lib/objectstore-plugin/asset-staging","--asset-staging-capacity=8Gi","--preview="]
+start=2026-12-17T01:44:10Z
+{
+  "host": null,
+  "message": "Swarming started",
+  "success": true
+}
+end=2026-12-17T01:55:22Z

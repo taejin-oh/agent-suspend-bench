@@ -7,6 +7,7 @@
 #           ACTOR_MEMORY(기본 512Mi) = Agent 1개의 메모리 한도. 대본의 min_actor_memory 이상이어야 한다.
 #           WORKER_MEMORY(기본 없음) = worker pod 1개의 메모리 한도. 주면 worker 가 받을 수 있는 Actor 수가 이 값으로 제한된다 (G 단계).
 #           USER_CLASS(기본 agentsession) = 부하 종류. substrate 의 locust/deploy.sh --user-class 로 그대로 전달한다.
+#           SANDBOX_CLASS(기본 gvisor) = sandbox 종류. gvisor 또는 microvm. substrate 의 deploy_locust.sh --sandbox-class 로 그대로 전달한다.
 set -euo pipefail
 source "$(dirname "$0")/env.sh"
 USER_CLASS="${USER_CLASS:-agentsession}"
@@ -21,7 +22,7 @@ fi
 cd "$SUBSTRATE_DIR"
 [ -x "$ROOT/bin/boomer-worker" ] || go build -o "$ROOT/bin/boomer-worker" ./cmd/benchmarking/boomer-worker
 [ -z "$script" ] || boomer-worker --check-agentsession-script "$script"
-{ time ./benchmarking/deploy_locust.sh --deploy --sandbox-class gvisor \
+{ time ./benchmarking/deploy_locust.sh --deploy --sandbox-class "${SANDBOX_CLASS:-gvisor}" \
     --actor-memory "${ACTOR_MEMORY:-512Mi}" --worker-count "${WORKER_COUNT:-4}" ${WORKER_MEMORY:+--worker-memory "$WORKER_MEMORY"} ${SKIP_BUILD:+--skip-build}
   time ./benchmarking/locust/deploy.sh --deploy --user-class "$USER_CLASS" ${script:+--agentsession-script "$script"}
 } 2>&1 | tee "$RESULTS/05_deploy_benchmark.log"

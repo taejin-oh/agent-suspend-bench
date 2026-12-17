@@ -1,0 +1,32 @@
+## node /var/lib/ate/snapshots/<actor-uid> (KB)
+164512	/var/lib/ate/snapshots/110d58aa-ac97-4b06-bf60-c74b4f76428c
+164288	/var/lib/ate/snapshots/11bdfa49-7fa0-418d-b432-34d9c59043d7
+164632	/var/lib/ate/snapshots/229194f6-226f-40d4-83ec-9a00ddb8e2dd
+156404	/var/lib/ate/snapshots/37cba6a1-225a-4e48-9141-e1d57be553fc
+163888	/var/lib/ate/snapshots/414c6171-3e29-4de2-95d6-b605c3e46e13
+155948	/var/lib/ate/snapshots/62e64ea2-81e8-4db1-9425-a78b1c79430f
+164792	/var/lib/ate/snapshots/9e40708c-a92f-4eae-9119-c183c6e56ac5
+164756	/var/lib/ate/snapshots/9e4e0db9-8135-40f8-a07f-d14796faef5f
+156348	/var/lib/ate/snapshots/a945ca67-6210-4eea-ad2d-f5a7ac3f07f1
+164272	/var/lib/ate/snapshots/c8e4b221-6bf0-425e-b7c5-b8758a91f40c
+176664	/var/lib/ate/snapshots/d432cb49-d29c-407c-91e3-ca7a73900418
+163756	/var/lib/ate/snapshots/d93e8f6b-9612-4c61-b4b0-f15eec7bcf04
+170884	/var/lib/ate/snapshots/e4060582-0b4a-4c20-ac6d-88dd87071e58
+179948	/var/lib/ate/snapshots/edf52d28-05aa-4fa1-beae-d25c242f123d
+## object store atespaces/benchmark/actors/<actor-uid> (KB)
+310844	/data/ate-snapshots/atespaces/benchmark/actors/110d58aa-ac97-4b06-bf60-c74b4f76428c
+312512	/data/ate-snapshots/atespaces/benchmark/actors/11bdfa49-7fa0-418d-b432-34d9c59043d7
+310212	/data/ate-snapshots/atespaces/benchmark/actors/229194f6-226f-40d4-83ec-9a00ddb8e2dd
+148864	/data/ate-snapshots/atespaces/benchmark/actors/37cba6a1-225a-4e48-9141-e1d57be553fc
+151748	/data/ate-snapshots/atespaces/benchmark/actors/414c6171-3e29-4de2-95d6-b605c3e46e13
+309904	/data/ate-snapshots/atespaces/benchmark/actors/4894cfa6-cf87-458b-a548-96df641362e3
+144868	/data/ate-snapshots/atespaces/benchmark/actors/62e64ea2-81e8-4db1-9425-a78b1c79430f
+157060	/data/ate-snapshots/atespaces/benchmark/actors/9e40708c-a92f-4eae-9119-c183c6e56ac5
+465636	/data/ate-snapshots/atespaces/benchmark/actors/9e4e0db9-8135-40f8-a07f-d14796faef5f
+291848	/data/ate-snapshots/atespaces/benchmark/actors/a945ca67-6210-4eea-ad2d-f5a7ac3f07f1
+307824	/data/ate-snapshots/atespaces/benchmark/actors/b255df6a-a019-4425-ac75-ee26be2d71a2
+450632	/data/ate-snapshots/atespaces/benchmark/actors/c8e4b221-6bf0-425e-b7c5-b8758a91f40c
+166412	/data/ate-snapshots/atespaces/benchmark/actors/d432cb49-d29c-407c-91e3-ca7a73900418
+154712	/data/ate-snapshots/atespaces/benchmark/actors/d93e8f6b-9612-4c61-b4b0-f15eec7bcf04
+315004	/data/ate-snapshots/atespaces/benchmark/actors/e4060582-0b4a-4c20-ac6d-88dd87071e58
+171408	/data/ate-snapshots/atespaces/benchmark/actors/edf52d28-05aa-4fa1-beae-d25c242f123d

@@ -1,0 +1,58 @@
+name=M_dry users=16 duration_s=608 extra=lifecycle_mode=async agentsession_awake=2 target_rps=0.5
+deployed=user_class=agentsession script=smoke-5step.yaml actor_memory=512Mi worker_count=1 worker_memory=1536Mi
+objectstore_plugin_args=["node","--socket=/run/objectstore-plugin/node.sock","--root=/var/lib/ate","--asset-staging-dir=/var/lib/objectstore-plugin/asset-staging","--asset-staging-capacity=8Gi","--preview="]
+start=2026-12-17T01:44:10Z
+{
+  "host": null,
+  "message": "Swarming started",
+  "success": true
+}
+
+end=2026-12-17T01:55:22Z
+## requests
+name                                 reqs  fail    p50ms    p95ms    p99ms    maxms
+CreateActor                            16     0       10       25       25       25
+CreateAtespace                         16     0        3        7        7        7
+ResumeActor                          1197   897       17      760     1100     2573
+Step_01_load_context                   71     0      130      210      270      269
+Step_02_download                       66     0      370      410      510      514
+Step_03_build                          62     0       97      160      180      178
+Step_04_test                           60     0      560      630      640      639
+Step_05_wrap_up                        57     0       15       64       91       91
+SuspendActorAsync                     299     0      420      800     1200     1613
+SuspendActorAsync_Register             16     0      150      270      270      272
+TimeToWake                            300     0      920     1800     3100     3828
+WakeFirstTouch                        300     0       13      110      240      284
+Aggregated                           2460   897       79     1100     1700     3828
+ERROR x897 ResumeActor: rpc error: code = ResourceExhausted desc = no worker has room for the actor
+## storage / memory / cpu
+duration_s=732 samples=727 device=vdb
+written_MiB_by_device: vdb=92829
+write_MiB_per_s: mean=126.9 p50=136.7 p95=313.8 p99=353.9 peak_1s=493.9
+write_MiB_per_s_busy_seconds_only(>1MiB/s): n=582 mean=158.2
+disk_util_pct: mean=30.0 p95=61.3 peak=82.7 seconds_over_90=0
+cpu_pct_all_cores: busy_mean=17.0 busy_p95=31.6 busy_peak=52.7 | iowait_mean=0.9 iowait_p95=2.3 iowait_peak=5.4
+mem_available_MiB: start=3677 min=2505 end=3071 | dirty_pagecache_MiB_peak=215
+node_snapshots_dir_MiB: start=0 peak=2584 end=487
+object_store_atespaces_MiB: start=4 peak=5303 end=5303
+## suspend(checkpoint) / resume(restore) phases, ms (atelet)
+layer   op          class    kind    scope           phase                n      p50      p90      p95      max
+atelet  checkpoint  gvisor   local   -               worker_checkpoint   316    234.0    422.5    502.8    969.1
+atelet  checkpoint  gvisor   local   -               persist            316      1.0      3.1      4.2    110.1
+atelet  checkpoint  gvisor   local   -               total              316    237.5    434.5    506.8   1002.1
+atelet  restore     gvisor   latest  -               download            66    350.8    558.8    595.1    744.5
+atelet  restore     gvisor   latest  -               worker_restore      66    111.5    207.2    281.8    321.5
+atelet  restore     gvisor   latest  -               total               66    492.2    760.0    892.9   1130.9
+atelet  restore     gvisor   local   -               worker_restore     252    384.3    846.0   1005.8   2072.8
+atelet  restore     gvisor   local   -               total              252    390.0    851.1   1011.3   2095.2
+## snapshot size per actor, MiB
+node: actors=14 median=161 min=152 max=176 total=2257
+object: actors=16 median=293 min=141 max=455 total=4072
+## load window only (부하가 걸린 구간: turnover 는 교체 구간)
+window=turnover fill done..end duration_s=602 device=vdb
+written_MiB=89148 write_MiB_per_s_mean=148
+disk_util_pct: mean=34 p95=63 peak_1s=78
+cpu_pct_all_cores: busy_mean=19 iowait_mean=1.1
+suspends=299 suspends_per_s=0.50 written_MiB_per_suspend=298 suspend_p50_s=0.42 suspends_in_flight_mean(rate*p50)=0.2
+## worker pods after
+benchmark-worker-79894584f5-csklr   1/1   Running   0     30m
